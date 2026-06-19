@@ -1,0 +1,8 @@
+pypdf
+python-docx
+pandas
+openpyxl
+sentence-transformers
+langchain-text-splitters
+faiss-cpu
+google-genai
